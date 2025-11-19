@@ -1,0 +1,532 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>about</title>
+
+  
+ <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playball&family=Open+Sans:wght@300;400;600&family=Poppins:wght@300;400;600;700&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body,html {
+            margin: 0;
+            padding: 0;
+            background: white;
+            font-family: 'Open Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .playball-font {
+            font-family: 'Playball', cursive;
+        }
+
+        .poppins-font {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .inter-font {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .gold-text {
+            color: #bf8b1a;
+        }
+
+        .hero-section {
+            position: relative;
+            height: 450px;
+            background: url(images/Hero\ banner.png) center/cover;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.63);
+        }
+
+        .navbar-custom {
+            position: absolute;
+            top: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.41);
+            padding: 10px 0;
+            width: 1440px;
+            max-width: 100%;
+            z-index: 10;
+        }
+
+        .hero-title {
+            position: absolute;
+            top: 225px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            z-index: 5;
+        }
+
+        .reservation-box {
+            border: 2px solid white;
+            padding: 20px;
+        }
+
+    
+        .about-content {
+            position: relative;
+            padding: 100px 0;
+        }
+
+        .chef-image {
+            width: 100%;
+            height: 486px;
+            object-fit: cover;
+     transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.chef-image:hover {
+    transform: scale(1.06);
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.30);
+      }
+
+        .about-card {
+            background: white;
+            border: 1px solid #8d5748;
+            box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.15);
+            padding: 40px 50px;
+            position: relative;
+            top: -100px;
+            z-index: 10;
+            margin-top: 157px;
+            right: 50px;
+        }
+        
+
+        .core-values {
+
+    padding: 100px 0;
+    background: #f9f9f9;
+
+}
+.value-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    padding: 30px;
+    height: 267px;
+    text-align: center;
+    transition: transform 0.35s ease, 
+                box-shadow 0.35s ease, 
+                border 0.35s ease;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.value-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0px 12px 35px rgba(0, 0, 0, 0.18);
+    border: 2px solid rgba(191, 139, 26, 0.6);
+}
+
+.value-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 26px;
+    text-align: center;
+    transition: color 0.3s ease;
+
+}
+.value-card:hover .value-title {
+    color: #bf8b1a; 
+}
+
+.value-line {
+    width: 400.5px;
+    height: 2px;
+    background: rgba(191, 139, 26, 0.65);
+    margin: 0 auto 25px;
+    transition: background 0.3s ease, width 0.3s ease;
+}
+
+.value-card:hover .value-line {
+    background: #bf8b1a;
+    width: 300px;
+}
+
+@media (max-width: 992px) {
+    .value-line {
+        width: 250px;
+    }
+}
+@media (max-width: 768px) {
+    .value-card {
+        height: auto;
+        padding: 25px;
+    }
+    .value-line {
+        width: 180px;
+    }
+}
+@media (max-width: 576px) {
+    .value-line {
+        width: 120px;
+    }
+  }
+
+.meet-chefs {
+    padding: 100px 0;
+    background: white;
+}
+
+.chef-card {
+    text-align: center;
+    margin: 20px;
+    transition: transform 0.3s ease;
+}
+
+.chef-card:hover {
+    transform: translateY(-8px);
+}
+
+.chef-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 19px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.chef-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.25);
+}
+
+@media (max-width: 768px) {
+    .chef-img {
+        height: 220px;
+        width: 100%;
+    }
+}
+@media (max-width: 576px) {
+    .chef-img {
+        height: 180px;
+        width: 100%;
+}
+}
+      
+       .testimonial-section {
+    position: relative;
+    height: 400px;
+    background: url(images/what.png) center/cover;
+}
+
+.dots input[type="radio"] {
+    display: none;
+}
+.dots {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.dots .dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.45);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.dots input[type="radio"]:checked + .dot {
+    background: #bf8b1a;
+    transform: scale(1.2);
+    box-shadow: 0 0 8px rgba(191, 139, 26, 0.7);
+}
+
+.dots .dot:hover {
+    transform: scale(1.15);
+    background: rgba(255, 34, 34, 0.849);
+}
+
+        .reservation-section {
+            position: relative;
+            height: 660px;
+            background: url(images/Hero\ banner.png) center/cover;
+        }
+        .reservation-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.57);
+        }
+        .reservation-form {
+            position: absolute;
+            top: 75px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 5;
+        
+        }
+        .reservation-input {
+            background: transparent;
+            border: 1px solid rgba(191, 139, 26, 0.65);
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            width: 253px;
+
+        }
+        .reservation-input::placeholder {
+            color: white;
+        }
+        .reservation-btn {
+            background: rgba(191, 139, 26, 0.6);
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            width: 253px;
+        }
+      
+        @media (max-width: 768px) {
+    .reservation-form {
+        top: 40px;
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .reservation-input,
+    .reservation-btn {
+        width: 100%;
+    }
+}
+        /* Footer */
+        .footer-section {
+            background: black;
+            color: white;
+            padding: 50px 40px;
+        }
+        .footer-label {
+            background: rgba(191, 139, 26, 0.54);
+            padding: 10px;
+            width: 106px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+
+        <!-- Navbar -->
+        <nav class="navbar-custom">
+            <div class="container-fluid px-5">
+                <div class="d-flex justify-content-between align-items-center w-100">
+                    <div class="text-white text-center">
+                        <h5 class="mb-0 fw-semibold" style="font-size: 30px;">The Venue</h5>
+                        <p class="mb-0" style="font-size: 20px; letter-spacing: 3px;">R E S T A U R A N T</p>
+                    </div>
+
+                    <div class="d-flex gap-3">
+                        <div class="d-flex gap-3 align-items-center">
+                            <a href="index.html" class="text-white text-decoration-none px-2">Home</a>
+                            <a href="about.html" class="text-white text-decoration-none px-2">About</a>
+                            <a href="menu.html" class="text-white text-decoration-none px-2">Menu</a>
+                            <a href="#" class="text-white text-decoration-none px-2">Delivery</a>
+                            <a href="#" class="text-white text-decoration-none px-2">Blog</a>
+                            <a href="contact.html" class="text-white text-decoration-none px-2">Contact</a>
+                        </div>
+                        <div class="reservation-box">
+                            <span class="text-white">Reservations: +23450805678</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Title -->
+        <div class="hero-title">
+            <p class="playball-font gold-text mb-2" style="font-size: 35px;">The Venue</p>
+            <h1 class="text-white fw-semibold" style="font-size: 40px;">About</h1>
+        </div>
+    </section>
+
+    
+    <section class="about-content">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="images/black man.png" alt="Chef cooking" class="chef-image">
+                </div>
+                <div class="col-md-6">
+                    <div class="about-card">
+                        <p class="playball-font gold-text mb-2" style="font-size: 24px;">Something new</p>
+                        <h3 class="fw-semibold mb-3" style="font-size: 24px;">An Extraordinary Experience</h3>
+                        <p style="font-size: 16px;">Lorem ipsum dolor sit amet consectetur. Amet est nibh arcu pellentesque mi aliquam nunc. In turpis euismod mi habitant diam faucibus nibh fringilla erat. Aenean eleifind magna consectetur fermentum auctor enim at. Aenean turpis arcu egestas turpis id eleifend malesuada.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-values">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="playball-font gold-text" style="font-size: 40px;">Our Core Values</h2>
+            </div>
+
+            <div class="row justify-content-center g-5">
+                <div class="col-md-5">
+                    <div class="value-card">
+                        <div>
+                            <h4 class="value-title poppins-font">Our Mission</h4>
+                            <div class="value-line"></div>
+                        </div>
+                        <p class="poppins-font" style="font-size: 16px; font-weight: 300; line-height: 1.6;">To become the most loved restaurant in our community—known for exceptional service, delightful flavors, and creating joyful dining experiences that bring people together.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-5">
+                    <div class="value-card">
+                        <div>
+                            <h4 class="value-title poppins-font">Our Vision</h4>
+                            <div class="value-line"></div>
+                        </div>
+                        <p class="poppins-font" style="font-size: 16px; font-weight: 300; line-height: 1.6;">To become the most loved restaurant in our community—known for exceptional service, delightful flavors, and creating joyful dining experiences that bring people together.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section class="meet-chefs">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="playball-font gold-text mb-2" style="font-size: 24px;">Something new</p>
+                <h3 class="fw-semibold" style="font-size: 24px;">Meet the Chefs</h3>
+            </div>
+
+            <div class="row justify-content-center g-4">
+                <div class="col-md-3">
+                    <div class="chef-card">
+                        <img src="images/first person.png" alt="Rejoice Benson" class="chef-img">
+                        <h5 class="poppins-font fw-bold" style="font-size: 18px;">Rejoice Benson</h5>
+                        <p class="poppins-font" style="font-size: 16px;">Restaurant Owner</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="chef-card">
+                        <img src="images/second person.png" alt="John Smith" class="chef-img">
+                        <h5 class="poppins-font fw-bold" style="font-size: 18px;">John Smith</h5>
+                        <p class="poppins-font" style="font-size: 16px;">Chief Cook</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="chef-card">
+                        <img src="images/third person.png" alt="Diana Williams" class="chef-img">
+                        <h5 class="poppins-font fw-bold" style="font-size: 18px;">Diana Williams</h5>
+                        <p class="poppins-font" style="font-size: 16px;">Cook</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="chef-card">
+                        <img src="images/fourth person.png" alt="Victor Collins" class="chef-img">
+                        <h5 class="poppins-font fw-bold" style="font-size: 18px;">Victor Collins</h5>
+                        <p class="poppins-font" style="font-size: 16px;">Cook</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What They Say Section -->
+    <section class="testimonial-section mb-5">
+        <div class="testimonial-overlay"></div>
+        <div class="position-absolute top-50 start-50 translate-middle text-center text-white" style="z-index: 5;">
+            <h3 class="playball-font mb-4" style="font-size: 30px;">What they say</h3>
+            <p class="mb-4" style="max-width: 600px;">Lorem ipsum dolor sit amet consectetur. Nunc quis mi enim magna nisl lectus. Eget varius scelerisque pellentesque</p>
+            <div class="dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+            <p class="mt-3">JAMES COOPER, CLIENT </p>
+        </div>
+    </section>
+
+  
+    <section class="reservation-section">
+        <div class="reservation-overlay"></div>
+
+        <div class="reservation-form">
+            <div class="text-center mb-5">
+                <p class="playball-font gold-text mb-2" style="font-size: 24px;">5 Stars</p>
+                <h2 class="text-white" style="font-size: 24px;">Make a Reservation</h2>
+            </div>
+
+            <div class="d-flex gap-3 mb-4 justify-content-center">
+                <input type="text" class="form-control reservation-input" placeholder="11/12/2025">
+                <input type="text" class="form-control reservation-input" placeholder="11:00 AM">
+                <input type="text" class="form-control reservation-input" placeholder="2 Person">
+            </div>
+
+            <div class="text-center">
+                <button class="btn reservation-btn">Make a Reservation</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row justify-content-between align-items-start">
+                <div class="col-md-4 text-center">
+                    <div class="mb-4">
+                        <h4 class="fw-semibold" style="font-size: 40px;">The Venue</h4>
+                        <p style="font-size: 30px; letter-spacing: 5px;">R E S T A U R A N T</p>
+                    </div>
+                    <p style="font-size: 16px;">Copyright@ 2025 All rights reserved/ This<br>template is made by Grace</p>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    <p style="font-size: 16px;">Lorem ipsum dolor sit amet consectetur. Nam vulputate duis at viverra enim pellentesque. Et egestas turpis turpis nec aliquam cursus. Et cras vitae netus augue amet.</p>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div class="footer-label">Address</div>
+                        <span style="font-size: 16px;">60 Raymond Opara, Lagos</span>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div class="footer-label">Phone</div>
+                        <span style="font-size: 16px;">08038306500,0856576686</span>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="footer-label">Email</div>
+                        <span style="font-size: 16px;">justmaystan@gmai.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

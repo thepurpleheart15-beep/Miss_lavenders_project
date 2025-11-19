@@ -1,0 +1,604 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playball&family=Open+Sans:wght@300;400;600&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body,html {
+            margin: 0;
+            padding: 0;
+            background: white;
+            font-family: 'Open Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        .playball-font {
+            font-family: 'Playball', cursive;
+        }
+        .poppins-font {
+            font-family: 'Poppins', sans-serif;
+        }
+        .gold-text {
+            color: #bf8b1a;
+        }
+
+
+        .hero-section {
+            position: relative;
+            height: 450px;
+            background: url(images/Hero\ banner.png) center/cover;
+        }
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.63);
+        }
+        .navbar-custom {
+            position: absolute;
+            top: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.41);
+            padding: 10px 0;
+            width: 1440px;
+            max-width: 100%;
+            z-index: 10;
+        }
+        .hero-title {
+            position: absolute;
+            top: 225px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            z-index: 5;
+        }
+        .reservation-box {
+            border: 2px solid white;
+            padding: 20px;
+        }
+
+
+        
+        .discover-menu {
+            padding: 80px 0;
+            background: white;
+        }
+        .menu-images {
+            padding: 60px 0;
+        }
+        .menu-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+
+        .menu-cards {
+            padding: 60px 0;
+            background: #f9f9f9;
+        }
+        .menu-card {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 30px 20px;
+        }
+        .menu-card h4 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .menu-item {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .menu-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        .menu-item h6 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        .menu-item-desc {
+            color: rgba(0, 0, 0, 0.6);
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        .menu-item-price {
+            color: #bf8b1a;
+            font-weight: 600;
+            font-size: 16px;
+        }
+        .order-btn {
+            background: white;
+            color: #bf8b1a;
+            border: 1px solid #bf8b1a;
+            padding: 8px 20px;
+            font-size: 14px;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+    .order-link {
+      color: var(--gold);
+      font-size: 14px;
+      margin-top: 5px;
+      display: inline-block;
+      transition: 0.3s ease;
+    }
+        .order-btn:hover {
+            background: #bf8b1a;
+            color: white;
+        }
+
+
+        .featured-items {
+            padding: 80px 0;
+        }
+        .featured-item {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .featured-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .featured-content {
+            padding: 20px;
+        }
+        .star-rating {
+            color: #ffc107;
+            margin-bottom: 10px;
+        }
+
+
+        .reservation-section {
+            position: relative;
+            height: 660px;
+            background: url(images/Hero\ banner.png) center/cover;
+        }
+        .reservation-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.57);
+        }
+
+        .reservation-form {
+            position: absolute;
+            top: 75px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 5;
+        }
+        .reservation-input {
+            background: transparent;
+            border: 1px solid rgba(191, 139, 26, 0.65);
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            width: 253px;
+        }
+        .reservation-input::placeholder {
+            color: white;
+        }
+        .reservation-btn {
+            background: rgba(191, 139, 26, 0.6);
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            width: 253px;
+        }
+
+        @media (max-width: 768px) {
+    .reservation-form {
+        top: 40px;
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .reservation-input,
+    .reservation-btn {
+        width: 100%;
+    }
+}
+        .footer-section {
+            background: black;
+            color: white;
+            padding: 50px 40px;
+        }
+        .footer-label {
+            background: rgba(191, 139, 26, 0.54);
+            padding: 10px;
+            width: 106px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+   
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+
+        <!-- Navbar -->
+        <nav class="navbar-custom">
+            <div class="container-fluid px-5">
+                <div class="d-flex justify-content-between align-items-center w-100">
+                    <div class="text-white text-center">
+                        <h5 class="mb-0 fw-semibold" style="font-size: 30px;">The Venue</h5>
+                        <p class="mb-0" style="font-size: 20px; letter-spacing: 3px;">R E S T A U R A N T</p>
+                    </div>
+
+                    <div class="d-flex gap-3">
+                        <div class="d-flex gap-3 align-items-center">
+                            <a href="index.html" class="text-white text-decoration-none px-2">Home</a>
+                            <a href="about.html" class="text-white text-decoration-none px-2">About</a>
+                            <a href="menu.html" class="text-white text-decoration-none px-2">Menu</a>
+                            <a href="#" class="text-white text-decoration-none px-2">Delivery</a>
+                            <a href="#" class="text-white text-decoration-none px-2">Blog</a>
+                            <a href="contact.html" class="text-white text-decoration-none px-2">Contact</a>
+                        </div>
+                        <div class="reservation-box">
+                            <span class="text-white">Reservations: +23450805678</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="hero-title">
+            <p class="playball-font gold-text mb-2" style="font-size: 35px;">The Venue</p>
+            <h1 class="text-white fw-semibold" style="font-size: 40px;">The Menu</h1>
+        </div>
+    </section>
+
+    <section class="discover-menu">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="playball-font gold-text mb-2" style="font-size: 24px;">Something new</p>
+                <h2 class="fw-semibold" style="font-size: 32px;">Discover Our Menu</h2>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <p>
+Lorem ipsum dolor sit amet consectetur. Nec quis venenatis purus blandit netus
+"wa dosten a rsus vae hund woll com amer Aconvalls ounc cam
+
+ornare et. Sapien sit leo pellentesque wolutpat nisl tincidunt sed. Risus leo Risus leo egestas egestas felis scelerisque dui leo mauris dis.</p>
+                </div>
+                <div class="col-md-6">
+                    <p>Lorem ipsum dolor sit amet consectetur. Nec quis pellentesque elit quis pellentesque viverra. Enim vel tellus sed viverra dignissim. Vestibulum lorem semper ultricies. Faucibus magna ultrices sagittis lectus eget ipsum vitae dictum mattis non.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-images">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <img src="images/first food.png" alt="Steak and Fries" class="menu-img">
+                </div>
+                <div class="col-md-4">
+                    <img src="images/second food.png" alt="Paella" class="menu-img">
+                </div>
+                <div class="col-md-4">
+                    <img src="images/third food.png" alt="Seafood Platter" class="menu-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-cards">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="menu-card">
+                        <h4 class="poppins-font">Starters</h4>
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Pork Tenderloin in Green Pepper</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Shrimp with Garlic</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$17</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Wild Mushroom with chicken</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Spicy with Baked Potatoes</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Roast Pork</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$17</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="menu-card">
+                        <h4 class="poppins-font">Main</h4>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Pork Tenderloin in Green Pepper</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Shrimp with Garlic</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$17</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Wild Mushroom with chicken</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Spicy with Baked Potatoes</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Roast Pork</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$17</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="menu-card">
+                        <h4 class="poppins-font">Deserts</h4>
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Pork Tenderloin in Green Pepper</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Shrimp with Garlic</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$17</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Wild Mushroom with chicken</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Spicy with Baked Potatoes</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <h6>Roast Pork</h6>
+                                    <p class="menu-item-desc mb-2">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="menu-item-price">$17</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-items py-5">
+    <div class="container">
+        <div class="row mb-4 align-items-center">
+            <div class="col-md-6">
+                <div class="featured-content">
+                    <div class="star-rating mb-2">★★★★★</div>
+                    <h5>Pork Tenderloin marinated in Green Pepper</h5>
+                    <p class="menu-item-desc">Pork / Tenderloin / Green Pepper / Veggies</p>
+                    <p class="menu-item-price h4">$20</p>
+                    <button class="order-btn">Order Now</button>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <img src="images/11.png" alt="" class="featured-img img-fluid">
+            </div>
+        </div>
+
+        <div class="row mb-4 align-items-center">
+            <div class="col-md-6">
+                <div class="featured-content">
+                    <div class="star-rating mb-2">★★★★★</div>
+                    <h5>Pork Tenderloin marinated in Green Pepper</h5>
+                    <p class="menu-item-desc">Pork / Tenderloin / Green Pepper / Veggies</p>
+                    <p class="menu-item-price h4">$20</p>
+                    <button class="order-btn">Order Now</button>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <img src="images/22.png" alt="" class="featured-img img-fluid">
+            </div>
+        </div>
+
+        <div class="row mb-4 align-items-center">
+            <div class="col-md-6">
+                <div class="featured-content">
+                    <div class="star-rating mb-2">★★★★★</div>
+                    <h5>Pork Tenderloin marinated in Green Pepper</h5>
+                    <p class="menu-item-desc">Pork / Tenderloin / Green Pepper / Veggies</p>
+                    <p class="menu-item-price h4">$20</p>
+                    <button class="order-btn">Order Now</button>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <img src="images/33.png" alt="" class="featured-img img-fluid">
+            </div>
+        </div>
+        </div> 
+    </div>
+    </section>
+
+    <section class="reservation-section">
+        <div class="reservation-overlay"></div>
+        <div class="reservation-form">
+            <div class="text-center mb-5">
+                <p class="playball-font gold-text mb-2" style="font-size: 24px;">5 Stars</p>
+                <h2 class="text-white" style="font-size: 24px;">Make a Reservation</h2>
+            </div>
+
+            <div class="d-flex gap-3 mb-4 justify-content-center">
+                <input type="text" class="form-control reservation-input" placeholder="11/12/2025">
+                <input type="text" class="form-control reservation-input" placeholder="11:00 AM">
+                <input type="text" class="form-control reservation-input" placeholder="2 Person">
+            </div>
+
+            <div class="text-center">
+                <button class="btn reservation-btn">Make a Reservation</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row justify-content-between align-items-start">
+                <div class="col-md-4 text-center">
+                    <div class="mb-4">
+                        <h4 class="fw-semibold" style="font-size: 40px;">The Venue</h4>
+                        <p style="font-size: 30px; letter-spacing: 5px;">R E S T A U R A N T</p>
+                    </div>
+                    <p style="font-size: 16px;">Copyright@ 2025 All rights reserved/ This<br>template is made by Grace</p>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    <p style="font-size: 16px;">Lorem ipsum dolor sit amet consectetur. Nam vulputate duis at viverra enim pellentesque. Et egestas turpis turpis nec aliquam cursus. Et cras vitae netus augue amet.</p>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div class="footer-label">Address</div>
+                        <span style="font-size: 16px;">60 Raymond Opara, Lagos</span>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div class="footer-label">Phone</div>
+                        <span style="font-size: 16px;">08038306500,0856576686</span>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="footer-label">Email</div>
+                        <span style="font-size: 16px;">justmaystan@gmai.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>
